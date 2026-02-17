@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="/assets/Logo-full.png" type="image/x-icon">
+    <link rel="shortcut icon" href="/assets/logo.png" type="image/x-icon">
 
     <!-- Tailwind + DaisyUI -->
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
@@ -19,12 +19,37 @@
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
 
+    <style>
+        * {
+            font-family: "Outfit", sans-serif;
+        }
+    </style>
+
     <title>Payoo - Login</title>
 </head>
 
-<body>
-    <h1>Hello</h1>
+<body class="min-h-screen max-w-md bg-[#F4F5F7] mx-auto space-y-8">
+    <div class="logo w-[200px] pt-32 mx-auto">
+        <img src="assets/Logo-full.png" alt="">
+    </div>
 
+    <div class="form">
+        <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow mx-auto rounded-2xl">
+            <div class="card-body">
+                <fieldset class="fieldset">
+                    <label class="label text-neutral font-bold">Mobile Number</label>
+                    <input maxlength="11" minlength="11" type="number" class="input rounded-full bg-[#F4F5F7]"
+                        placeholder="Enter your number" />
+                    </br>
+                    <label class="label text-neutral font-bold">4 Digit Pin</label>
+                    <input type="password" class="input rounded-full bg-[#F4F5F7]" placeholder="Enter 4 Digit Pin" />
+                    <button class="btn btn-primary rounded-full mt-4">Login</button>
+                </fieldset>
+            </div>
+        </div>
+    </div>
+    <!-- JavaScript -->
+    <script src="/script/login.js"></script>
 </body>
 
 </html>
