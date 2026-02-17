@@ -7,7 +7,7 @@ document.getElementById("login-btn").addEventListener("click", function () {
   console.log(pinNumber);
   if (contactNumber == "01234567890" && pinNumber == "1234") {
     alert("Login Success");
-    window.location.assign("/home.html");
+    window.location.assign("../home.html");
   } else {
     alert("Please enter correct Mobile and Pin Number");
     return;
